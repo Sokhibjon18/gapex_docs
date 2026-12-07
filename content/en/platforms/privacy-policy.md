@@ -3,7 +3,7 @@ title: "Privacy Policy"
 description: "How Gapex collects, uses, stores, and protects your information."
 ---
 
-Last Updated: June 1, 2026
+Last Updated: December 7, 2026
 
 Welcome to Gapex. Your privacy is important to us. This Privacy Policy explains how Gapex ("we", "our", or "us"), operated by MULTIBROKER MChJ, collects, uses, stores, and protects your information when you use our services.
 
@@ -21,7 +21,7 @@ When you create an account using social login, we may collect: your name, email 
 
 ### 1.2 Social Media Data
 
-If you connect your social media accounts to Gapex (including Facebook and Instagram via the Meta APIs, and YouTube via the YouTube API Services), we may access and store the following data depending on permissions granted: posts and videos, comments on posts and videos, replies you author, username and profile information. This data is used to enable comment management, content analysis, and AI-assisted responses. For platform-specific details, see Section 12 (YouTube) and Section 13 (Facebook and Instagram).
+If you connect your social media accounts to Gapex (including Facebook and Instagram via the Meta APIs, YouTube via the YouTube API Services, and TikTok via the TikTok API for Business), we may access and store the following data depending on permissions granted: posts and videos, comments on posts and videos, replies you author, username and profile information. This data is used to enable comment management, content analysis, and AI-assisted responses. For platform-specific details, see Section 12 (YouTube), Section 13 (Facebook and Instagram) and Section 14 (TikTok).
 
 ### 1.3 Usage Data
 
@@ -37,11 +37,11 @@ Gapex uses artificial intelligence technologies to analyze social media interact
 
 ## 4. Data Storage and Retention
 
-Gapex stores user data including videos, posts, comments, and replies connected to your account. We also store authentication tokens (including OAuth refresh tokens) for as long as your account remains active and consent is granted. Gapex uses cookies and similar technologies in users' browsers and devices to operate the service and maintain sessions. If you delete your account, disconnect a social media account, or revoke access via the relevant provider's security settings, we begin processing your deletion request — typically reviewed within 7–14 business days — and the associated data and tokens are fully removed from our systems within 30 days. For platform-specific deletion and revocation procedures, see Section 12 (YouTube) and Section 13 (Facebook and Instagram).
+Gapex stores user data including videos, posts, comments, and replies connected to your account. We also store authentication tokens (including OAuth refresh tokens) for as long as your account remains active and consent is granted. Gapex uses cookies and similar technologies in users' browsers and devices to operate the service and maintain sessions. If you delete your account, disconnect a social media account, or revoke access via the relevant provider's security settings, we begin processing your deletion request — typically reviewed within 7–14 business days — and the associated data and tokens are fully removed from our systems within 30 days. For platform-specific deletion and revocation procedures, see Section 12 (YouTube), Section 13 (Facebook and Instagram) and Section 14 (TikTok).
 
 ## 5. Third-Party Services
 
-Gapex may use third-party services to operate the platform and may transfer limited data to trusted processors as necessary to provide the service, including: social media platform APIs (Meta — Facebook and Instagram, Google/YouTube, Telegram, Apple App Store, Google Play); AI providers for response generation (such as OpenAI and Anthropic); cloud hosting and storage providers; and error-tracking, security, and analytics tools. These providers process data only on Gapex's behalf and solely to deliver their services, and do not sell it. We require third-party providers to handle data securely and in accordance with applicable privacy standards.
+Gapex may use third-party services to operate the platform and may transfer limited data to trusted processors as necessary to provide the service, including: social media platform APIs (Meta — Facebook and Instagram, Google/YouTube, TikTok, Telegram, Apple App Store, Google Play); AI providers for response generation (such as OpenAI and Anthropic); cloud hosting and storage providers; and error-tracking, security, and analytics tools. These providers process data only on Gapex's behalf and solely to deliver their services, and do not sell it. We require third-party providers to handle data securely and in accordance with applicable privacy standards.
 
 ## 6. Data Security
 
@@ -49,7 +49,7 @@ We take reasonable technical and organizational measures to protect your informa
 
 ## 7. User Rights and Data Control
 
-Gapex users have the right to: access their stored data; request correction of inaccurate data; delete their account and associated information; and disconnect connected social media accounts. To request data deletion or assistance, contact us at sokhib@jett.uz. For step-by-step instructions, see our [Data Deletion Instructions](../data-deletion-instructions/). If you have connected a Google account (including YouTube), you can also revoke Gapex's access at any time via the Google security settings page: https://myaccount.google.com/connections?filters=3,4&hl=en. If you have connected a Facebook Page or Instagram account, you can remove Gapex's access at any time in your Facebook Settings → Business Integrations.
+Gapex users have the right to: access their stored data; request correction of inaccurate data; delete their account and associated information; and disconnect connected social media accounts. To request data deletion or assistance, contact us at sokhib@jett.uz. For step-by-step instructions, see our [Data Deletion Instructions](../data-deletion-instructions/). If you have connected a Google account (including YouTube), you can also revoke Gapex's access at any time via the Google security settings page: https://myaccount.google.com/connections?filters=3,4&hl=en. If you have connected a Facebook Page or Instagram account, you can remove Gapex's access at any time in your Facebook Settings → Business Integrations. If you have connected a TikTok account, you can remove Gapex's access at any time in the security settings of the TikTok app (apps and services permissions).
 
 ## 8. Business Accounts
 
@@ -105,7 +105,33 @@ Data is retained for as long as the account/connection remains active. You may d
 
 We do not sell this data and use it solely to provide the Gapex service, in accordance with the Meta Platform Terms and Developer Policies.
 
-## 14. Contact Information
+## 14. TikTok Data
+
+When you connect a TikTok Business Account to Gapex (operated by MULTIBROKER MChJ), you authorize Gapex on TikTok's own login page, and we access and process the following data through the TikTok API for Business — only for the accounts you have explicitly connected and authorized:
+
+- **Profile information:** account ID, display name, username, profile picture and follower count.
+- **Videos:** the list of videos published on your account, with their captions, cover images, links, and view, like, comment and share counts.
+- **Comments:** comments on your videos, replies to them, and comment metadata (author name/ID, timestamp, like count).
+- **Insights:** account and video statistics such as views, likes, comments, shares and follower growth.
+- **Access tokens** required to call the TikTok API on your behalf.
+
+By connecting a TikTok account, you also agree to the TikTok Terms of Service (https://www.tiktok.com/legal/terms-of-service) and the TikTok Privacy Policy (https://www.tiktok.com/legal/privacy-policy).
+
+### 14.1 How we use it
+
+We show your videos and their comments in the Gapex dashboard so your team can handle customer questions in one place; we let you reply to comments and delete comments; and we show the statistics of each video next to the customer questions and sales leads it brought. Replies are written by your team or drafted by AI from your business's own information; you choose whether AI drafts need approval before they are posted or are posted automatically. We do not use TikTok data for advertising.
+
+### 14.2 How we store and protect it
+
+Data is stored in a secure database; access tokens are stored only on our servers and are never shown in the app; and access is limited to the organization of the connected account. Comment text may be sent to our AI providers (see Section 5) only to draft replies and to recognize customer questions, such as questions about price or delivery.
+
+### 14.3 Retention and deletion
+
+Data is retained for as long as the account is connected. When you disconnect a TikTok account in Gapex, its access tokens are deleted immediately and the stored TikTok data is deleted within 30 days. You can also remove Gapex's access in the security settings of the TikTok app (apps and services permissions); after that Gapex no longer receives data from TikTok, and the stored TikTok data is deleted within 30 days. For other deletion requests, contact us at sokhib@jett.uz.
+
+We do not sell TikTok data and use it solely to provide the Gapex service, in accordance with TikTok's terms for developers.
+
+## 15. Contact Information
 
 If you have questions or concerns regarding this Privacy Policy or your personal data, please contact us at:
 

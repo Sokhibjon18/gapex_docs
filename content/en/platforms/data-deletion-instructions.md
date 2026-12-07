@@ -3,7 +3,7 @@ title: "Data Deletion Instructions"
 description: "How to request deletion of your Gapex data."
 ---
 
-Last Updated: **June 1, 2026**
+Last Updated: **December 7, 2026**
 
 If you would like to request deletion of your data from Gapex, you can do so by contacting our support team.
 
@@ -27,5 +27,5 @@ Data deletion requests are typically reviewed within **7–14 business days**, a
 
 ## Third-Party Platforms
 
-If you connected your social media accounts through third-party platforms such as Instagram or Facebook, you may also remove Gapex’s access directly from your social media account settings. Once access is removed, Gapex will no longer receive new data from those platforms.
+If you connected your social media accounts through third-party platforms such as Instagram, Facebook or TikTok, you may also remove Gapex’s access directly from your social media account settings. Once access is removed, Gapex will no longer receive new data from those platforms.
 

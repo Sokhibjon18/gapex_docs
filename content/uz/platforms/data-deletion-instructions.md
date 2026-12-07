@@ -3,7 +3,7 @@ title: "Ma'lumotlarni o'chirish bo'yicha yo'riqnoma"
 description: "Gapex'dagi ma'lumotlaringizni o'chirishni qanday so'rash mumkin."
 ---
 
-Oxirgi yangilanish: **2026-yil 1-iyun**
+Oxirgi yangilanish: **2026-yil 7-dekabr**
 
 Agar Gapex'dan ma'lumotlaringizni o'chirishni so'ramoqchi bo'lsangiz, qo'llab-quvvatlash jamoamiz bilan bog'lanish orqali buni amalga oshirishingiz mumkin.
 
@@ -27,4 +27,4 @@ Ma'lumotlarni o'chirish so'rovlari odatda **7–14 ish kuni** ichida ko'rib chiq
 
 ## Uchinchi tomon platformalari
 
-Agar ijtimoiy tarmoq hisoblaringizni Instagram yoki Facebook kabi uchinchi tomon platformalari orqali ulagan bo'lsangiz, Gapex'ning kirishini bevosita ijtimoiy tarmoq hisob sozlamalaringizdan olib tashlashingiz ham mumkin. Kirish olib tashlangandan so'ng, Gapex bu platformalardan yangi ma'lumotlarni olmaydi.
+Agar ijtimoiy tarmoq hisoblaringizni Instagram, Facebook yoki TikTok kabi uchinchi tomon platformalari orqali ulagan bo'lsangiz, Gapex'ning kirishini bevosita ijtimoiy tarmoq hisob sozlamalaringizdan olib tashlashingiz ham mumkin. Kirish olib tashlangandan so'ng, Gapex bu platformalardan yangi ma'lumotlarni olmaydi.

@@ -6,7 +6,7 @@ on:
 
 jobs:
   deploy:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
@@ -21,5 +21,11 @@ jobs:
       - name: Build
         run: hugo --minify
 
-      - name: Deploy
-        run: sudo rsync -av --delete public/ /var/www/docs.replai.uz/
+      - name: Deploy to the server
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+        run: |
+          install -d -m 700 ~/.ssh
+          (umask 077; printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy_key)
+          echo "146.59.34.238 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL+GHbmZ+SMuGRffD0Rv7uTdkC0VcK2o19AxPds9Xpk5" > ~/.ssh/known_hosts
+          rsync -rltz --delete -e "ssh -i ~/.ssh/deploy_key" public/ gapex@146.59.34.238:/

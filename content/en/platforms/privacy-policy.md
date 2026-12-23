@@ -3,7 +3,7 @@ title: "Privacy Policy"
 description: "How Gapex collects, uses, stores, and protects your information."
 ---
 
-Last Updated: December 7, 2026
+Last Updated: December 23, 2026
 
 Welcome to Gapex. Your privacy is important to us. This Privacy Policy explains how Gapex ("we", "our", or "us"), operated by MULTIBROKER MChJ, collects, uses, stores, and protects your information when you use our services.
 
@@ -21,7 +21,7 @@ When you create an account using social login, we may collect: your name, email 
 
 ### 1.2 Social Media Data
 
-If you connect your social media accounts to Gapex (including Facebook and Instagram via the Meta APIs, YouTube via the YouTube API Services, and TikTok via the TikTok API for Business), we may access and store the following data depending on permissions granted: posts and videos, comments on posts and videos, replies you author, username and profile information. This data is used to enable comment management, content analysis, and AI-assisted responses. For platform-specific details, see Section 12 (YouTube), Section 13 (Facebook and Instagram) and Section 14 (TikTok).
+If you connect your social media accounts to Gapex (including Facebook, Instagram and WhatsApp via the Meta APIs, YouTube via the YouTube API Services, and TikTok via the TikTok API for Business), we may access and store the following data depending on permissions granted: posts and videos, comments on posts and videos, direct messages and their files, replies you author, usernames, names and profile information, and, for WhatsApp, customers' phone numbers. This data is used to enable comment and message management, content analysis, and AI-assisted responses. For platform-specific details, see Section 12 (YouTube), Section 13 (Facebook and Instagram), Section 14 (TikTok) and Section 15 (WhatsApp).
 
 ### 1.3 Usage Data
 
@@ -29,19 +29,19 @@ We may automatically collect certain technical information when you use our serv
 
 ## 2. How We Use Your Information
 
-We use the collected data to provide and improve our services, including: managing and organizing social media messages and comments; providing AI-powered message analysis; generating AI-assisted replies to comments or messages; improving system performance; providing customer support; maintaining platform security.
+We use the collected data to provide and improve our services, including: managing and organizing social media messages and comments; providing AI-powered message analysis; generating AI-assisted replies to comments or messages; improving system performance; providing customer support; maintaining platform security. Data received through the WhatsApp Business Platform is used only as described in Section 15.
 
 ## 3. AI Processing of Data
 
-Gapex uses artificial intelligence technologies to analyze social media interactions and generate suggested responses. For this purpose: content such as messages and comments may be processed by third-party AI providers; when possible, we send anonymized or minimized versions of the data to these AI services; AI providers process the information solely to generate responses or perform analysis.
+Gapex uses artificial intelligence technologies to analyze social media interactions and generate suggested responses. For this purpose: content such as messages and comments may be processed by third-party AI providers; AI providers process the information solely to generate responses or perform analysis.
 
 ## 4. Data Storage and Retention
 
-Gapex stores user data including videos, posts, comments, and replies connected to your account. We also store authentication tokens (including OAuth refresh tokens) for as long as your account remains active and consent is granted. Gapex uses cookies and similar technologies in users' browsers and devices to operate the service and maintain sessions. If you delete your account, disconnect a social media account, or revoke access via the relevant provider's security settings, we begin processing your deletion request — typically reviewed within 7–14 business days — and the associated data and tokens are fully removed from our systems within 30 days. For platform-specific deletion and revocation procedures, see Section 12 (YouTube), Section 13 (Facebook and Instagram) and Section 14 (TikTok).
+Gapex stores user data including videos, posts, comments, and replies connected to your account. We also store authentication tokens (including OAuth refresh tokens) for as long as your account remains active and consent is granted. Gapex uses cookies and similar technologies in users' browsers and devices to operate the service and maintain sessions. If you delete your account, disconnect a social media account, or revoke access via the relevant provider's security settings, we begin processing your deletion request — typically reviewed within 7–14 business days — and the associated data and tokens are removed from our systems within 30 days, and from our backups within a further 30 days. For platform-specific deletion and revocation procedures, see Section 12 (YouTube), Section 13 (Facebook and Instagram), Section 14 (TikTok) and Section 15 (WhatsApp).
 
 ## 5. Third-Party Services
 
-Gapex may use third-party services to operate the platform and may transfer limited data to trusted processors as necessary to provide the service, including: social media platform APIs (Meta — Facebook and Instagram, Google/YouTube, TikTok, Telegram, Apple App Store, Google Play); AI providers for response generation (such as OpenAI and Anthropic); cloud hosting and storage providers; and error-tracking, security, and analytics tools. These providers process data only on Gapex's behalf and solely to deliver their services, and do not sell it. We require third-party providers to handle data securely and in accordance with applicable privacy standards.
+Gapex may use third-party services to operate the platform and may transfer limited data to trusted processors as necessary to provide the service, including: social media platform APIs (Meta — Facebook, Instagram and WhatsApp, Google/YouTube, TikTok, Telegram, Apple App Store, Google Play); AI providers for drafting replies and analysis (such as OpenAI and Google, including through OpenRouter); push-notification services (Google Firebase and Apple), which receive the name of the person who wrote to you; cloud hosting and storage providers; and error-tracking, security, and analytics tools. These providers process data only on Gapex's behalf and solely to deliver their services, and do not sell it. We require third-party providers to handle data securely and in accordance with applicable privacy standards.
 
 ## 6. Data Security
 
@@ -49,7 +49,7 @@ We take reasonable technical and organizational measures to protect your informa
 
 ## 7. User Rights and Data Control
 
-Gapex users have the right to: access their stored data; request correction of inaccurate data; delete their account and associated information; and disconnect connected social media accounts. To request data deletion or assistance, contact us at sokhib@jett.uz. For step-by-step instructions, see our [Data Deletion Instructions](../data-deletion-instructions/). If you have connected a Google account (including YouTube), you can also revoke Gapex's access at any time via the Google security settings page: https://myaccount.google.com/connections?filters=3,4&hl=en. If you have connected a Facebook Page or Instagram account, you can remove Gapex's access at any time in your Facebook Settings → Business Integrations. If you have connected a TikTok account, you can remove Gapex's access at any time in the security settings of the TikTok app (apps and services permissions).
+Gapex users have the right to: access their stored data; request correction of inaccurate data; delete their account and associated information; and disconnect connected social media accounts. To request data deletion or assistance, contact us at sokhib@jett.uz. For step-by-step instructions, see our [Data Deletion Instructions](../data-deletion-instructions/). If you have connected a Google account (including YouTube), you can also revoke Gapex's access at any time via the Google security settings page: https://myaccount.google.com/connections?filters=3,4&hl=en. If you have connected a Facebook Page or Instagram account, you can remove Gapex's access at any time in your Facebook Settings → Business Integrations. If you have connected a TikTok account, you can remove Gapex's access at any time in the security settings of the TikTok app (apps and services permissions). If you have connected a WhatsApp number, you can remove Gapex's access at any time in the WhatsApp Business app (Settings → Account → Business Platform → Gapex → Disconnect) or, if the number is not used in that app, in your Meta business settings.
 
 ## 8. Business Accounts
 
@@ -89,15 +89,16 @@ When you connect your Facebook Page or Instagram business account to Gapex (oper
 
 - **Page/account information:** ID, name, profile picture, category.
 - **Content and activity:** posts on your page, comments left by users, comment metadata (author name/ID, timestamp), and reaction/like counts.
+- **Messages:** direct messages people send to your Page or Instagram account and the replies, with their files, the sender's name, username, profile photo and ID, and the time.
 - **Access tokens** required to call the Meta APIs on your behalf.
 
 ### 13.1 How we use it
 
-We display this content in the Gapex dashboard so you can monitor and manage customer engagement from one place; we let you reply to comments and hide or delete them; and we use webhooks to sync new comments in real time.
+We display this content in the Gapex dashboard so you can monitor and manage customer engagement from one place; we let you reply to comments and messages and hide or delete comments; and we use webhooks to sync new comments and messages in real time. Comments and messages are sent to our AI providers (see Section 5) to draft replies and analyze them.
 
 ### 13.2 How we store and protect it
 
-Data is stored in a secure database and object storage; access tokens are protected; and access is limited to the organization of the connected account.
+Data is stored in a secure database and object storage; access tokens are encrypted; and access is limited to the organization of the connected account, to the Gapex staff who need it to run and support the service, and to the service providers listed in Section 5.
 
 ### 13.3 Retention and deletion
 
@@ -131,7 +132,40 @@ Data is retained for as long as the account is connected. When you disconnect a 
 
 We do not sell TikTok data and use it solely to provide the Gapex service, in accordance with TikTok's terms for developers.
 
-## 15. Contact Information
+## 15. WhatsApp Data
+
+When you connect your WhatsApp Business number to Gapex (operated by MULTIBROKER MChJ), we access and process the following data through Meta's WhatsApp Business Platform — only for the numbers you have explicitly connected and authorized:
+
+- **Business account information:** WhatsApp Business account ID, phone number and its ID, display name, quality rating and time zone.
+- **Customer information:** the WhatsApp name, username, ID and phone number of the people you exchange messages with.
+- **Messages:** messages received and replies sent — text, photos, videos, voice messages, documents, stickers, locations and the names of shared contacts — with their time and their delivery and read status.
+- **Information created from the messages:** transcripts of voice messages, descriptions of photos and videos, text taken from documents, topic and mood labels, conversation summaries and lead records.
+- **WhatsApp Business app data** (if your number also works in the app on your phone): the messages you send from the app after connecting, and the names and WhatsApp IDs of the contacts saved in the app, including people who have not written to you. The phone numbers in that contact list are not stored in readable form. We do not request conversations from before the connection.
+- **Access tokens** required to call the WhatsApp API on your behalf.
+
+### 15.1 How we use it
+
+We display these conversations in the Gapex dashboard so you can answer customers from one place; we use webhooks to receive new messages in real time; and we send your team notifications that show the customer's name.
+
+Message text, files and earlier parts of the conversation are sent to our AI providers (see Section 5) to draft replies, analyze messages, turn voice messages into text, describe photos and videos, summarize conversations, fill in lead records, prepare the description of your account and answer your team's questions in the AI assistant. The customer's name and phone number may also be sent when the AI assistant reads chats and leads or when the AI confirms a returning customer's number. This processing also runs while auto-reply is off; for AI to send replies on its own, you must turn auto-reply on.
+
+Replies from Gapex go only to customers who have written to you, within 24 hours of their last message. If you connect another service to Gapex, such as a stock system, a short product search based on the customer's message is sent to it. We do not use WhatsApp data for advertising or to train AI models.
+
+### 15.2 How we store and protect it
+
+Data is stored in a secure database and object storage; access tokens are encrypted; and access is limited to the organization of the connected number, to the Gapex staff who need it to run and support the service, and to the service providers listed in Section 5. Messages pass through Meta's servers under Meta's own terms.
+
+### 15.3 Retention and deletion
+
+Data is retained for as long as the number is connected. You may disconnect a number in Gapex at any time: its access token and saved contact list are then deleted immediately, and the rest of the WhatsApp data, including conversations, files and the information created from the messages, is deleted within 30 days.
+
+You can also revoke Gapex's access on Meta's side: in the WhatsApp Business app (Settings → Account → Business Platform → Gapex → Disconnect) or, if the number is not used in that app, in your Meta business settings. After that Gapex receives no new data from the number, and, unless the number is connected to Gapex again, the stored WhatsApp data is deleted within 30 days.
+
+Copies in our backups are removed within a further 30 days. Counters of replies sent, which contain no customer data, are kept for up to three months to apply the monthly limit. For other deletion requests, including if you exchanged WhatsApp messages with a business that uses Gapex, contact us at sokhib@jett.uz.
+
+We process this data on behalf of the business that connected the number, do not sell it and use it solely to provide the Gapex service, in accordance with the Meta Platform Terms, Developer Policies, the Meta Terms for WhatsApp Business Platform and the WhatsApp Business Messaging Policy.
+
+## 16. Contact Information
 
 If you have questions or concerns regarding this Privacy Policy or your personal data, please contact us at:
 

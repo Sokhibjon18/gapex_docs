@@ -4,4 +4,4 @@ description: "Platform-specific setup guides and configuration."
 weight: 2
 ---
 
-Gapex supports six platforms. Each guide covers authentication, polling setup, and platform-specific features.
+Gapex supports seven platforms. Each guide covers authentication, polling setup, and platform-specific features.

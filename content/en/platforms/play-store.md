@@ -11,7 +11,8 @@ This guide walks you through creating a Google Cloud service account, generating
 ## Prerequisites
 
 - A Google account with access to [Google Cloud Console](https://console.cloud.google.com)
-- Access to [Google Play Console](https://play.google.com/console) with admin permissions for your app
+- Access to [Google Play Console](https://play.google.com/console) as the account owner, or as a user who is allowed to invite users (**Admin**)
+- Your app's **package name** (for example `com.company.app`)
 
 ---
 
@@ -53,23 +54,23 @@ Enter a project name (e.g., `Gapex Play Store`) and click **Create**.
 
 ### Step 6: Select the New Project
 
-Click **Select a project** again and choose the project you just created.
+Wait for the notification that the project has been created. Then click **Select a project** again and choose the project you just created.
 
-![Select new project](/images/play-store/06-select-new-project.png)
+![Project is being created](/images/play-store/06-project-creating.png)
 
 ---
 
 ## 3. Create a Service Account
 
-### Step 7: Look for IAM and admin
+### Step 7: Open IAM and Admin
 
-Navigate to **IAM & Admin** → **Service Accounts**.
+On the welcome page, click **IAM and admin** under **Quick access**. If you do not see it, open the menu (☰) in the top-left corner and choose **IAM & Admin**.
 
 ![IAM and Admin](/images/play-store/07-iam-and-admin.png)
 
-### Step 8: Open Navigation Menu
+### Step 8: Open Service Accounts
 
-Click the hamburger menu (☰) in the top-left corner and find **Service account**.
+In the left sidebar, click **Service accounts**.
 
 ![Open menu](/images/play-store/08-open-menu.png)
 
@@ -203,18 +204,76 @@ Paste the service account email address you copied in Step 12.
 
 ### Step 27: Set Permissions
 
-Under **Permissions**, select the app you want to connect. Grant the following permissions:  **Admin(all permission)**
+Leave **Set access expiry date** unchecked. If you set a date, the connection stops working on that day.
 
-Click **Invite** to add the service account.
+Under **Permissions**, open the **App permissions** tab, click **Add app** and select the app you want to connect. Tick **Reply to reviews** and click **Apply**. No other permission is needed.
 
-![Set permissions](/images/play-store/27-set-permissions.png)
+Click **Invite user** to add the service account.
 
+### Step 28: Wait for the Permission to Apply
+
+Google can take up to 24 hours to apply a new permission. If Gapex says the service account cannot read the app's reviews right after you invited it, try again later.
+
+---
+
+## 7. Connect to Gapex
+
+Go to [app.gapex.ai](https://app.gapex.ai) and sign in to your account. Go to the **Accounts** section in the left panel, click **+ Connect account** and select **Google Play**. Enter the following information:
+
+![Google Play connect form in Gapex](/images/play-store/28-connect-gapex.png)
+
+| Field | Description | Where to find |
+|-------|-------------|---------------|
+| **Account name** | How the app appears in Gapex | Any name you choose |
+| **Package name** | The app's identifier, like `com.company.app` | The `id=` part of your app's Google Play link: `play.google.com/store/apps/details?id=com.company.app` |
+| **Service account key (.json)** | The key file of the service account | Step 17: the downloaded `.json` file. Click **Choose a .json file** and upload it unchanged |
+
+After entering the information, click **Connect**. Gapex checks the key and the package name with Google before saving anything. If something is wrong, it tells you which field to fix.
+
+---
+
+## What happens next
+
+After connecting, Gapex automatically starts the following processes:
+
+1. **Review sync** — Play Store reviews appear in the Gapex dashboard.
+2. **Review monitoring** — The system checks for new reviews about once an hour.
+3. **AI suggestion system** — Gapex generates response suggestions based on review context.
+
+---
+
+## Troubleshooting
+
+### "This is not a service account key file"
+**Problem:** The uploaded file is an OAuth client file, an API key, or another file.
+**Solution:** In Google Cloud → IAM & Admin → Service Accounts, open the service account, then **Keys** → **Add key** → **Create new key** → **JSON** (Steps 13–17). Upload the downloaded file unchanged.
+
+### "Google did not accept this key"
+**Problem:** The key has been deleted or disabled, or its service account no longer exists.
+**Solution:** Create a new JSON key for the service account (Steps 13–17) and upload that file.
+
+### "Google Play Android Developer API is turned off"
+**Problem:** The API is not enabled in the Google Cloud project the key belongs to.
+**Solution:** Enable it (Steps 18–22), wait a few minutes and try again.
+
+### "This service account cannot read the app's reviews"
+**Problem:** The service account was not invited in Play Console, has no **Reply to reviews** permission for this app, or the permission has not been applied yet.
+**Solution:** Check Steps 23–27. If you have just invited it, wait up to 24 hours. The same error appears when the package name belongs to another Play Console account.
+
+### "Google found no app with this package name"
+**Problem:** The package name is wrong, or the app is in a different Play Console account.
+**Solution:** Copy the package name from the `id=` part of your app's Google Play link. The app must be in the same Play Console account the service account was invited to.
+
+### "Google is not responding right now"
+**Problem:** Google is temporarily unavailable or is limiting requests.
+**Solution:** Try again in a few minutes. Nothing was saved.
 
 ---
 
 ## Limitations
 
 - **API Quota**: Google Play Developer API has daily quota limits for review replies.
-- **Review Access**: Only reviews from the last 7 days can be replied to via the API.
+- **Review Access**: Only reviews written or edited in the last 7 days are available through the API.
+- **Reviews with text only**: Google's API returns only reviews that contain text. Ratings without a comment do not appear.
 - **Service Account Scope**: The service account only has access to apps explicitly granted in Google Play Console permissions.
 - **Reply Length**: Google Play review replies have a maximum length of 350 characters.

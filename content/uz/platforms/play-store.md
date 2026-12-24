@@ -11,7 +11,8 @@ Ushbu qo'llanma Google Cloud xizmat hisobini yaratish, JSON hisob ma'lumotlari f
 ## Talablar
 
 - [Google Cloud Console](https://console.cloud.google.com) ga kirish imkoniga ega Google hisobi
-- Ilovangiz uchun administrator huquqlari bilan [Google Play Console](https://play.google.com/console) ga kirish imkoni
+- [Google Play Console](https://play.google.com/console) ga akkaunt egasi sifatida yoki foydalanuvchilarni taklif qila oladigan foydalanuvchi (**Admin**) sifatida kirish imkoni
+- Ilovangizning **paket nomi** (package name), masalan `com.company.app`
 
 ---
 
@@ -53,23 +54,23 @@ Loyiha nomini kiriting (masalan, `Gapex Play Store`) va **Create** tugmasini bos
 
 ### 6-qadam: Yangi loyihani tanlang
 
-Yana **Select a project** tugmasini bosing va yangi yaratilgan loyihani tanlang.
+Loyiha yaratilgani haqidagi bildirishnomani kuting. So'ng yana **Select a project** tugmasini bosing va yangi yaratilgan loyihani tanlang.
 
-![Yangi loyihani tanlang](/images/play-store/06-select-new-project.png)
+![Loyiha yaratilmoqda](/images/play-store/06-project-creating.png)
 
 ---
 
 ## 3. Xizmat hisobini yaratish
 
-### 7-qadam: IAM and Admin ni toping
+### 7-qadam: IAM and Admin ni oching
 
-**IAM & Admin** → **Service Accounts** bo'limiga o'ting.
+Bosh sahifadagi **Quick access** ostida **IAM and admin** ni bosing. Agar u ko'rinmasa, yuqori chap burchakdagi menyuni (☰) ochib, **IAM & Admin** ni tanlang.
 
 ![IAM va Admin](/images/play-store/07-iam-and-admin.png)
 
-### 8-qadam: Navigatsiya menyusini oching
+### 8-qadam: Service Accounts ni oching
 
-Yuqori chap burchakdagi gorizontal menyu (☰) belgisini bosing va **Service account** ni toping.
+Chap yon paneldagi **Service accounts** ni bosing.
 
 ![Menyuni oching](/images/play-store/08-open-menu.png)
 
@@ -143,29 +144,35 @@ JSON hisob ma'lumotlari fayli kompyuteringizga avtomatik ravishda yuklab olinadi
 
 ## 5. Google Play Android Developer API ni yoqish
 
-### 20-qadam: APIs & Services bo'limiga o'ting
+### 18-qadam: APIs & Services bo'limiga o'ting
 
-**APIs & Services** → **Library** bo'limiga o'ting.
+Chap yon panelda **APIs & Services** → **Library** bo'limiga o'ting.
 
-![APIs va Services](/images/play-store/20-apis-and-services.png)
+![APIs va Services](/images/play-store/18-apis-and-services.png)
 
-### 21-qadam: Google Play Android Developer API ni qidiring
+### 19-qadam: API kutubxonasini oching
 
-API kutubxonasida `Google Play Android Developer API` ni qidiring.
+API kutubxonasining bosh sahifasi ochiladi. Qidiruv maydonini bosing.
 
-![API qidirish](/images/play-store/21-search-play-api.png)
+![API kutubxonasi](/images/play-store/19-api-library.png)
 
-### 22-qadam: API ni tanlang
+### 20-qadam: Google Play Android Developer API ni qidiring
+
+Qidiruv maydoniga `Google Play Android Developer API` deb yozing.
+
+![API qidirish](/images/play-store/20-search-play-api.png)
+
+### 21-qadam: API ni tanlang
 
 Qidiruv natijalaridan **Google Play Android Developer API** ni bosing.
 
-![API ni tanlang](/images/play-store/22-select-play-api.png)
+![API ni tanlang](/images/play-store/21-select-play-api.png)
 
-### 23-qadam: API ni yoqing
+### 22-qadam: API ni yoqing
 
 **Enable** tugmasini bosing.
 
-![API ni yoqing](/images/play-store/23-enable-play-api.png)
+![API ni yoqing](/images/play-store/22-enable-play-api.png)
 
 ---
 
@@ -197,13 +204,76 @@ Chap yon paneldagi **Users and permissions** tugmasini bosing.
 
 ### 27-qadam: Ruxsatlarni sozlang
 
-**Permissions** bo'limida ulashni xohlagan ilovangizni tanlang. Quyidagi ruxsatlarni bering: **View app information and download bulk reports**, **Reply to reviews** va **View app quality information**. Xizmat hisobini qo'shish uchun **Invite** tugmasini bosing.
+**Set access expiry date** belgisini qo'ymang. Sana belgilansa, ulanish o'sha kuni ishlamay qoladi.
 
-![Ruxsatlarni sozlang](/images/play-store/27-set-permissions.png)
+**Permissions** bo'limida **App permissions** yorlig'ini oching, **Add app** tugmasini bosing va ulamoqchi bo'lgan ilovangizni tanlang. **Reply to reviews** ruxsatini belgilang va **Apply** tugmasini bosing. Boshqa ruxsat kerak emas.
+
+Xizmat hisobini qo'shish uchun **Invite user** tugmasini bosing.
+
+### 28-qadam: Ruxsat kuchga kirishini kuting
+
+Yangi ruxsat Google'da kuchga kirishi 24 soatgacha cho'zilishi mumkin. Agar taklif qilganingizdan so'ng darhol Gapex xizmat hisobi ilova sharhlarini o'qiy olmasligini aytsa, keyinroq qayta urinib ko'ring.
+
+---
+
+## 7. Gapex'ga ulash
+
+[app.gapex.ai](https://app.gapex.ai) sahifasiga o'ting va hisobingizga kiring. Chap paneldagi **Accounts** bo'limiga o'ting, **+ Connect account** tugmasini bosing va **Google Play** ni tanlang. Quyidagi ma'lumotlarni kiriting:
+
+![Gapex'dagi Google Play ulash formasi](/images/play-store/28-connect-gapex.png)
+
+| Maydon | Tavsif | Qayerdan olish |
+|--------|--------|----------------|
+| **Account name** | Ilova Gapex'da qanday nom bilan ko'rinishi | O'zingiz xohlagan nom |
+| **Package name** | Ilova identifikatori, masalan `com.company.app` | Ilovangizning Google Play havolasidagi `id=` qismi: `play.google.com/store/apps/details?id=com.company.app` |
+| **Service account key (.json)** | Xizmat hisobining kalit fayli | 17-qadam: yuklab olingan `.json` fayl. **Choose a .json file** ni bosib, uni o'zgartirmasdan yuklang |
+
+Ma'lumotlarni kiritgandan so'ng **Connect** tugmasini bosing. Gapex hech narsani saqlashdan oldin kalit va paket nomini Google orqali tekshiradi. Biror narsa noto'g'ri bo'lsa, qaysi maydonni tuzatish kerakligini aytadi.
+
+---
+
+## Keyin nima bo'ladi
+
+Ulangandan so'ng, Gapex avtomatik ravishda quyidagi jarayonlarni boshlaydi:
+
+1. **Sharh sinxronlash** — Play Store sharhlari Gapex dashboardida paydo bo'ladi.
+2. **Sharh monitoring** — Tizim yangi sharhlarni taxminan soatiga bir marta tekshiradi.
+3. **AI taklif tizimi** — Gapex sharh kontekstiga asoslangan javob takliflarini yaratadi.
+
+---
+
+## Muammolarni hal qilish
+
+### "Bu xizmat hisobi kalit fayli emas"
+**Muammo:** Yuklangan fayl OAuth client fayli, API kalit yoki boshqa fayl.
+**Yechim:** Google Cloud → IAM & Admin → Service Accounts bo'limida xizmat hisobini oching, so'ng **Keys** → **Add key** → **Create new key** → **JSON** ni tanlang (13–17-qadamlar). Yuklab olingan faylni o'zgartirmasdan yuklang.
+
+### "Google bu kalitni qabul qilmadi"
+**Muammo:** Kalit o'chirilgan yoki o'chirib qo'yilgan, yoki uning xizmat hisobi endi mavjud emas.
+**Yechim:** Xizmat hisobi uchun yangi JSON kalit yarating (13–17-qadamlar) va o'sha faylni yuklang.
+
+### "Google Play Android Developer API o'chiq"
+**Muammo:** Kalit tegishli bo'lgan Google Cloud loyihasida API yoqilmagan.
+**Yechim:** Uni yoqing (18–22-qadamlar), bir necha daqiqa kuting va qayta urinib ko'ring.
+
+### "Bu xizmat hisobi ilova sharhlarini o'qiy olmaydi"
+**Muammo:** Xizmat hisobi Play Console'ga taklif qilinmagan, unda shu ilova uchun **Reply to reviews** ruxsati yo'q, yoki ruxsat hali kuchga kirmagan.
+**Yechim:** 23–27-qadamlarni tekshiring. Agar hozirgina taklif qilgan bo'lsangiz, 24 soatgacha kuting. Paket nomi boshqa Play Console akkauntiga tegishli bo'lsa ham shu xato chiqadi.
+
+### "Google bu paket nomi bilan ilova topmadi"
+**Muammo:** Paket nomi noto'g'ri yoki ilova boshqa Play Console akkauntida.
+**Yechim:** Paket nomini ilovangizning Google Play havolasidagi `id=` qismidan nusxalang. Ilova xizmat hisobi taklif qilingan Play Console akkauntida bo'lishi kerak.
+
+### "Google hozir javob bermayapti"
+**Muammo:** Google vaqtincha ishlamayapti yoki so'rovlarni cheklayapti.
+**Yechim:** Bir necha daqiqadan keyin qayta urinib ko'ring. Hech narsa saqlanmadi.
+
+---
 
 ## Cheklovlar
 
-- **API kvotasi**: Google Play Developer API da sharhlariga javob berish uchun kunlik kvota chegaralari mavjud.
-- **Sharhlarga kirish**: API orqali faqat so'nggi 7 kun ichidagi sharhlarga javob berish mumkin.
+- **API kvotasi**: Google Play Developer API da sharhlarga javob berish uchun kunlik kvota chegaralari mavjud.
+- **Sharhlarga kirish**: API orqali faqat so'nggi 7 kun ichida yozilgan yoki tahrirlangan sharhlar olinadi.
+- **Faqat matnli sharhlar**: Google API faqat matni bor sharhlarni qaytaradi. Izohsiz baholar ko'rinmaydi.
 - **Xizmat hisobi doirasi**: Xizmat hisobi faqat Google Play Console ruxsatlarida aniq ko'rsatilgan ilovalarga kirish huquqiga ega.
 - **Javob uzunligi**: Google Play sharhlariga beriladigan javoblarning maksimal uzunligi 350 belgidan iborat.
